@@ -9,7 +9,7 @@ self.page += 1
 ```
 
 ##### 名称，文法の変更
-Xcodeがほぼ自動で修正してくれる．
+Xcodeがほぼ自動で修正してくれる．<br>
 例:
 
 | Before | After |
