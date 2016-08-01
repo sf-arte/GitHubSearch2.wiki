@@ -26,7 +26,7 @@ getValue(JSON, key: "score")
 // after
 getValue(JSON: JSON, key: "score")
 ```
-あるいは，関数の定義でアンダーバーをつける．
+あるいは，関数の定義でアンダーバーをつけることで引数名を省略可とする．
 ```Swift
 // before
 getValue<T>(JSON: JSONObject, key: String) throws -> T {
