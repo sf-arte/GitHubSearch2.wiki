@@ -36,10 +36,6 @@ getValue<T>(_ JSON: JSONObject, key: String) throws -> T {
 
 ##### 引数のvarの削除
 ```Swift
-//　(廃止)値渡し
+//　内部で変更しても元の変数には影響がない（廃止）
 let failure = { (task: URLSessionDataTask!, var error: NSError!) -> Void in ...
-//　const渡し
-let failure = { (task: URLSessionDataTask!, error: NSError!) -> Void in ...
-//　参照渡し
-let failure = { (task: URLSessionDataTask!, inout error: NSError!) -> Void in ...
 ```
